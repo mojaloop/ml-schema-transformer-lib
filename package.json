@@ -56,7 +56,7 @@
   "dependencies": {
     "@apidevtools/swagger-parser": "13.1.0",
     "@mojaloop/api-snippets": "18.4.3",
-    "@mojaloop/central-services-error-handling": "13.2.1",
+    "@mojaloop/central-services-error-handling": "13.2.2",
     "@mojaloop/central-services-logger": "12.0.1",
     "@mojaloop/central-services-shared": "20.0.0",
     "ajv": "8.20.0",
@@ -70,7 +70,7 @@
   "overrides": {
     "@grpc/grpc-js": "1.14.5",
     "@mojaloop/central-services-shared": {
-      "@mojaloop/central-services-error-handling": "13.2.1",
+      "@mojaloop/central-services-error-handling": "13.2.2",
       "@mojaloop/central-services-logger": "12.0.1"
     },
     "brace-expansion@5": "5.0.12",
@@ -151,7 +151,7 @@
     "vitest": "5.1.2"
   },
   "optionalDependencies": {
-    "@rollup/rollup-linux-x64-musl": "4.69.2"
+    "@rollup/rollup-linux-x64-musl": "4.69.3"
   },
   "standard-version": {
     "scripts": {
