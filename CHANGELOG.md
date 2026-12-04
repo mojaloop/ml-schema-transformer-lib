@@ -2,6 +2,21 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [2.10.3](https://github.com/mojaloop/ml-schema-transformer-lib/compare/v2.10.2...v2.10.3) (2026-12-04)
+
+
+### Bug Fixes
+
+* **security:** drop the global minimatch override ([0830d2f](https://github.com/mojaloop/ml-schema-transformer-lib/commit/0830d2f26dbe44b5bbcf921ad24796083f66e195))
+
+
+### Chore
+
+* **deps:** move @types/node to 26.x with the Node 26 runtime ([f4ddb3a](https://github.com/mojaloop/ml-schema-transformer-lib/commit/f4ddb3ad08ced3ed009159c1469ce4194e0235ab))
+* **deps:** take patch releases and drop overrides matching nothing ([a457e22](https://github.com/mojaloop/ml-schema-transformer-lib/commit/a457e223f260a2ee101c93177305829c6fa5de99))
+* update dependencies and apply security patches ([b6da21f](https://github.com/mojaloop/ml-schema-transformer-lib/commit/b6da21ff8894f5a23ce02ac678c06d63a5bc3002))
+* update dependencies and apply security patches ([e27912d](https://github.com/mojaloop/ml-schema-transformer-lib/commit/e27912d303efed28c08f8f7eddb74da43bdcedcf))
+
 ### [2.10.2](https://github.com/mojaloop/ml-schema-transformer-lib/compare/v2.10.1...v2.10.2) (2026-10-10)
 
 
