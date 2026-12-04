@@ -1,17 +1,6 @@
 disabled: false
 scan-type: source
-ignore:
-  - vulnerability: GHSA-vfj7-8cjw-p6xm
-    include-aliases: true
-    reason: >-
-      braces: no patched release exists (<= 3.0.3 affected, 3.0.3 is latest); only path ts-auto-mock -> micromatch, both
-      at latest
-  - vulnerability: GHSA-g3hv-75wg-m249
-    include-aliases: true
-    reason: 'Unfixable npm transitive vulnerability: minimatch (moderate severity) as of 2026-12-01'
-  - vulnerability: GHSA-c859-jr93-m5j4
-    include-aliases: true
-    reason: 'Unfixable npm transitive vulnerability: minimatch (moderate severity) as of 2026-12-01'
+ignore: []
 output:
   - table
   - json

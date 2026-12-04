@@ -5,18 +5,20 @@
   "allowlist": [
     // NOTE: Please add as much information as possible to any items added to the allowList
     //
-    // Only one advisory in this tree has no fix in any version. Everything else is patched
-    // with a real npm override in package.json rather than suppressed here.
+    // Only the two minimatch advisories below lack a patched release in their consumer's
+    // range. Everything else is patched with a real npm override in package.json rather
+    // than suppressed here.
     //
-    // GHSA-vfj7-8cjw-p6xm - braces: stack-exhaustion DoS through deeply nested patterns.
-    // No patched release exists in any major: the advisory covers "<= 3.0.3" and 3.0.3 is
-    // the newest version published. The only path is @mojaloop/api-snippets ->
-    // ts-auto-mock@3.7.4 -> micromatch@4.0.8 -> braces, and both ts-auto-mock and
-    // micromatch are already at their latest versions (ts-auto-mock pins micromatch
-    // exactly), so no parent bump removes it either. Dev/test-mock tooling, never on a
-    // runtime path. Remove once braces 3.0.4 ships.
-    "GHSA-g3hv-75wg-m249",
-    "GHSA-c859-jr93-m5j4"
+    // GHSA-g3hv-75wg-m249 (minimatch < 11.0.1) and GHSA-c859-jr93-m5j4 (minimatch 7.4.0 -
+    // 11.0.7) - path-scoped to typedoc's own copy only (reached directly or via
+    // typedoc-theme-hierarchy, hence the leading wildcard). typedoc@0.28.20 (latest) declares
+    // minimatch ^10.2.5 and no patched 10.x exists (10.2.6 is the last 10.x and both
+    // advisories cover all of it; fixes start at 11.0.1 / 11.0.8). Forcing 11 onto typedoc
+    // would cross a major. typedoc is docs-only dev tooling, never on a runtime path. Every
+    // other minimatch copy is already patched (eslint/typescript-eslint 11.0.10,
+    // openapi-core 5.1.9, dotgitignore 3.1.5). Remove once typedoc accepts minimatch 11.
+    "GHSA-g3hv-75wg-m249|*typedoc>minimatch",
+    "GHSA-c859-jr93-m5j4|*typedoc>minimatch"
   ],
   "moderate": true
 }
