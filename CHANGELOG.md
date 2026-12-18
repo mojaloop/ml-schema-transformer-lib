@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [2.10.4](https://github.com/mojaloop/ml-schema-transformer-lib/compare/v2.10.3...v2.10.4) (2026-12-18)
+
+
+### Chore
+
+* **deps:** update dependencies and apply security patches ([52a0a43](https://github.com/mojaloop/ml-schema-transformer-lib/commit/52a0a4392da7ff89ad3ab35775e531f24cae4a05))
+
 ### [2.10.3](https://github.com/mojaloop/ml-schema-transformer-lib/compare/v2.10.2...v2.10.3) (2026-12-04)
 
 
