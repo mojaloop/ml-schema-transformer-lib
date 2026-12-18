@@ -15,8 +15,10 @@
     // minimatch ^10.2.5 and no patched 10.x exists (10.2.6 is the last 10.x and both
     // advisories cover all of it; fixes start at 11.0.1 / 11.0.8). Forcing 11 onto typedoc
     // would cross a major. typedoc is docs-only dev tooling, never on a runtime path. Every
-    // other minimatch copy is already patched (eslint/typescript-eslint 11.0.10,
-    // openapi-core 5.1.9, dotgitignore 3.1.5). Remove once typedoc accepts minimatch 11.
+    // other minimatch copy is patched or outside both ranges (eslint 11.0.10,
+    // typescript-eslint 11.0.13, api-snippets 5.1.9, dotgitignore 3.1.5). Re-checked
+    // 2026-12-15: typedoc 0.28.20 is still the latest and still declares minimatch ^10.2.5.
+    // Remove once typedoc accepts minimatch 11.
     "GHSA-g3hv-75wg-m249|*typedoc>minimatch",
     "GHSA-c859-jr93-m5j4|*typedoc>minimatch"
   ],
